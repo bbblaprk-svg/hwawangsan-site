@@ -328,13 +328,6 @@ section[id],div[id]{scroll-margin-top:86px}
   background:linear-gradient(90deg,var(--forest-700) 0%,var(--forest-600) 36%,var(--amber) 100%);
 }
 .greeting-card > *{position:relative}
-.greeting-card > .greeting-stamp{
-  position:absolute;top:28px;right:28px;
-  width:60px;height:60px;border-radius:50%;
-  border:2px solid rgba(198,120,54,.55);color:var(--amber-700);
-  display:grid;place-items:center;font-size:14px;font-weight:700;letter-spacing:.04em;
-  transform:rotate(-8deg);
-}
 .greeting-eyebrow{
   display:inline-flex;align-items:center;gap:10px;
   font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
@@ -346,21 +339,39 @@ section[id],div[id]{scroll-margin-top:86px}
   font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.32;letter-spacing:-.02em;font-weight:700;
   color:var(--forest-900);margin:0;
 }
-.greeting-orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto 24px;color:var(--forest-600)}
+.greeting-orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 16px;color:var(--forest-600)}
 .greeting-orn::before,.greeting-orn::after{content:"";width:clamp(36px,10vw,110px);height:1px;background:linear-gradient(90deg,transparent,#C9D6BE)}
 .greeting-orn::after{transform:scaleX(-1)}
 .greeting-orn .ico{width:20px;height:20px}
-.greeting-body{max-width:740px;margin:0 auto;text-align:left}
-.greeting-body p{font-size:clamp(16.5px,1.35vw,19px);line-height:1.95;color:#2E3E34;word-break:keep-all;letter-spacing:-.005em}
-.greeting-body p + p{margin-top:1em}
-.greeting-body p:first-child{color:var(--forest-900);font-weight:700}
-.greeting-body .greeting-sign{margin-top:1.25em;text-align:right;font-weight:400;color:#3F5147}
-.greeting-sign strong{display:inline-block;margin-top:2px;color:var(--forest-800);font-weight:700;font-size:1.05em}
+.greeting-hint{
+  display:inline-flex;align-items:center;gap:8px;
+  margin:0 auto 18px;padding:8px 18px;
+  border-radius:999px;border:1px solid rgba(198,120,54,.32);
+  background:rgba(255,255,255,.72);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  font-size:14px;font-weight:700;letter-spacing:-.01em;color:var(--amber-700);
+}
+.greeting-hint svg{width:17px;height:17px;flex:none}
+.greeting-video{
+  width:100%;max-width:380px;aspect-ratio:9/16;
+  margin:0 auto;border-radius:24px;overflow:hidden;
+  background:var(--forest-950);
+  border:1px solid rgba(198,120,54,.38);
+  box-shadow:0 22px 46px rgba(14,33,23,.24),0 0 0 6px rgba(255,255,255,.55);
+}
+.greeting-video video{display:block;width:100%;height:100%;object-fit:cover;background:var(--forest-950)}
+.greeting-foot{
+  margin:16px auto 0;
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  font-size:13.5px;line-height:1.6;color:var(--muted);
+}
+.greeting-foot a{color:var(--forest-700);font-weight:700;text-underline-offset:3px}
+.greeting-foot a:hover{color:var(--forest-900)}
 @media (max-width:640px){
   .greeting{padding:clamp(14px,4vw,22px) 0 clamp(40px,9vw,56px)}
-  .greeting-card{border-radius:22px;padding:30px 20px 28px}
-  .greeting-card > .greeting-stamp{display:none}
-  .greeting-body p{font-size:16.5px;line-height:1.92}
+  .greeting-card{border-radius:22px;padding:28px 16px 24px}
+  .greeting-video{max-width:320px;border-radius:20px}
+  .greeting-hint{font-size:13px;padding:7px 14px;margin-bottom:14px}
 }
 
 /* ---------- 핵심 정보 띠 ---------- */
@@ -686,17 +697,20 @@ section[id],div[id]{scroll-margin-top:86px}
   <section class="greeting" aria-labelledby="greeting-title">
     <div class="wrap">
       <article class="greeting-card">
-        <span class="greeting-stamp" aria-hidden="true">2027</span>
         <p class="greeting-eyebrow">한 해를 마무리하며</p>
         <h2 id="greeting-title">송년·새해 인사</h2>
         <div class="greeting-orn" aria-hidden="true"><svg class="ico"><use href="#i-tree"/></svg></div>
-        <div class="greeting-body">
-          <p>2026년 한 해 동안 화왕산 오토캠핑장을 찾아주신 모든 캠퍼분들께 진심으로 감사드립니다.</p>
-          <p>맑은 날에도, 비가 오고 바람이 불던 날에도 잊지 않고 찾아주셔서 정말 감사했습니다. 한 해 동안 모든 분들이 무사하게 캠핑을 즐기고 건강하게 돌아가주셔서 무엇보다 감사하고 다행스러운 마음이 큽니다.</p>
-          <p>한 분 한 분 일일이 인사드려야 하는데, 글로 먼저 감사 인사를 전하게 되어 죄송한 마음입니다. 다녀가신 뒤 남겨주신 정성스러운 리뷰와 따뜻한 사진에도 다시 한번 깊이 감사드립니다.</p>
-          <p>다가오는 2027년 새해에도 하시는 일 모두 잘 풀리시고, 가족·지인분들과 건강하고 평안한 한 해 보내시길 바랍니다. 새해 복 많이 받으세요!</p>
-          <p class="greeting-sign">감사합니다.<br><strong>화왕산 오토캠핑장 드림</strong></p>
+        <p class="greeting-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          소리 켜고 재생해 보세요 · 약 30초
+        </p>
+        <div class="greeting-video">
+          <video controls playsinline preload="metadata" poster="media/thanks_2027_poster.jpg" width="720" height="1280" aria-label="화왕산 오토캠핑장 송년·새해 감사 인사 영상 (30초, 피아노 연주)">
+            <source src="media/hwawangsan_thanks_2027.mp4" type="video/mp4">
+            이 브라우저에서는 영상을 재생할 수 없습니다. <a href="media/hwawangsan_thanks_2027.mp4">영상 파일 보기</a>
+          </video>
         </div>
+        <p class="greeting-foot">화왕산 오토캠핑장 송년·새해 인사 영상 · <a href="media/hwawangsan_thanks_2027.mp4">영상만 보기</a></p>
       </article>
     </div>
   </section>
