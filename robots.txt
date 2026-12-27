@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bbblaprk-svg.github.io/hwawangsan-site/sitemap.xml
