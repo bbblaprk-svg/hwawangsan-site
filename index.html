@@ -327,7 +327,10 @@ section[id],div[id]{scroll-margin-top:86px}
 .photos-label{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;color:var(--forest-700)}
 .photos-label .ico{width:18px;height:18px}
 .photos-note{font-size:13.5px;color:var(--muted)}
-.photo-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.photo-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.photo-track figure{grid-column:span 2}
+.photo-track figure:nth-child(4){grid-column:2 / span 2}
+.photo-track figure:nth-child(5){grid-column:4 / span 2}
 .photo-slot{
   aspect-ratio:16/10;border:2px dashed var(--sage-300);border-radius:20px;
   background:repeating-linear-gradient(135deg,#F7F1E4 0 14px,#F1E9D7 14px 28px);
@@ -339,6 +342,7 @@ section[id],div[id]{scroll-margin-top:86px}
 .photo-slot span{font-size:12.5px;color:var(--muted)}
 @media (max-width:760px){
   .photo-track{grid-template-columns:1fr;gap:12px}
+  .photo-track figure,.photo-track figure:nth-child(4),.photo-track figure:nth-child(5){grid-column:auto}
   .photo-slot{aspect-ratio:16/7}
 }
 
@@ -651,6 +655,14 @@ section[id],div[id]{scroll-margin-top:86px}
         <figure style="margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(20,41,29,.08);background:#fff;box-shadow:0 8px 24px rgba(20,41,29,.06);">
           <img src="images/photo-03-mood.jpg" alt="화왕산 능선 아래 따뜻한 조명이 켜진 저녁 캠핑 분위기" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
           <figcaption style="padding:12px 14px;font-size:13px;font-weight:600;color:#21382b;">화왕산 능선과 저녁 조명</figcaption>
+        </figure>
+        <figure style="margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(20,41,29,.08);background:#fff;box-shadow:0 8px 24px rgba(20,41,29,.06);">
+          <img src="images/photo-04-night.jpg" alt="화왕산 능선 아래 밤하늘과 따뜻한 조명이 켜진 화왕산 오토캠핑장 야경" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+          <figcaption style="padding:12px 14px;font-size:13px;font-weight:600;color:#21382b;">화왕산 밤 야경 · 캠핑장 조명</figcaption>
+        </figure>
+        <figure style="margin:0;border-radius:18px;overflow:hidden;border:1px solid rgba(20,41,29,.08);background:#fff;box-shadow:0 8px 24px rgba(20,41,29,.06);">
+          <img src="images/photo-05-terrace.jpg" alt="화왕산 능선을 마주한 관리동 앞 보도블록 테라스와 파라솔, 야외 테이블" style="width:100%;aspect-ratio:4/3;object-fit:cover;display:block;" loading="lazy">
+          <figcaption style="padding:12px 14px;font-size:13px;font-weight:600;color:#21382b;">관리동 앞 테라스 · 보도블록</figcaption>
         </figure>
       </div>
     </div>
